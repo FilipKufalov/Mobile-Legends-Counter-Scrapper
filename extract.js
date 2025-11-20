@@ -19,7 +19,7 @@ if (!hero_id || hero_id < 1) {
     deviceScaleFactor: 0.4
   });
 
-  console.log(`🔄 Scraping hero ID: ${hero_id}`);
+  console.log(`hero ID: ${hero_id}`);
 
   try {
     await page.goto(
